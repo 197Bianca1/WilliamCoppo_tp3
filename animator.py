@@ -158,3 +158,4 @@ class RandoAnimator:
             cmds.undoInfo(closeChunk=True)
 
         cmds.currentTime(1)
+# correction

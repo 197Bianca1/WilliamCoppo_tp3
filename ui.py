@@ -274,3 +274,4 @@ class RandoAnimatorUI(QtWidgets.QDialog):
         #ajoute le layout du bouton dans le layout
         layout.addLayout(button_layout)
      
+# correction
